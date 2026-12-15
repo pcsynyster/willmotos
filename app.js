@@ -810,7 +810,7 @@ function pdfCabecalho(doc, titulo, subtitulo) {
   const W = doc.internal.pageSize.getWidth();
   doc.setFillColor(...PDF_ESCURO);
   doc.rect(0, 0, W, 40, "F");
-  try { doc.addImage(LOGO_DATA, "JPEG", 12, 4, 43, 32); } catch (e) {}
+  try { doc.addImage(LOGO_DATA, "PNG", 12, 10, 62, 20); } catch (e) {}
   doc.setTextColor(255, 255, 255);
   doc.setFont("helvetica", "bold");
   doc.setFontSize(16);

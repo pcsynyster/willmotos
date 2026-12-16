@@ -146,6 +146,7 @@ label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); 
 .empty { text-align: center; color: var(--muted); padding: 40px 16px; border: 1px dashed var(--line); border-radius: var(--radius); }
 
 .cols-2 { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; }
+.cols-2 > * { min-width: 0; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
 .alert-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
 .alert-row:last-child { border-bottom: 0; }

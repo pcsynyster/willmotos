@@ -850,6 +850,7 @@ function pdfSecao(doc, y, titulo) {
   return y + 7;
 }
 
+
 function pdfTabela(doc, y, colunas, linhas) {
   const W = doc.internal.pageSize.getWidth();
   const larg = W - 24;
@@ -977,11 +978,11 @@ function gerarPDF(o) {
     doc.setTextColor(...PDF_CINZA);
     const termo = doc.splitTextToSize(db.config.termo, W - 24);
     doc.text(termo, 12, y);
-    y += termo.length * 3.6 + 6;
+    y += termo.length * 3.6 + 2;
   }
 
-  y = pdfQuebra(doc, y, 22);
-  y += 12;
+  if (y + 16 > doc.internal.pageSize.getHeight() - 12) { doc.addPage(); y = 16; }
+  y += 10;
   doc.setDrawColor(...PDF_CINZA);
   doc.setLineWidth(0.3);
   doc.line(12, y, 92, y);

@@ -40,7 +40,7 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
     radial-gradient(500px 400px at 85% 90%, rgba(225, 29, 46, .18), transparent 60%),
     var(--bg);
 }
-.splash-logo { width: min(520px, 86vw); }
+.splash-logo { width: min(340px, 80vw); border-radius: 22px; box-shadow: 0 30px 60px rgba(0, 0, 0, .55); }
 
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -66,7 +66,7 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
   width: 230px; flex-shrink: 0; background: var(--bg-2); border-right: 1px solid var(--line);
   padding: 20px 14px; position: sticky; top: 0; height: 100vh;
 }
-.brand img { width: 100%; display: block; margin: 6px 0 28px; }
+.brand img { width: 100%; border-radius: 12px; display: block; margin-bottom: 24px; }
 .nav { display: flex; flex-direction: column; gap: 4px; }
 .nav button {
   display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 10px;
@@ -82,7 +82,7 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
   border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5;
   background: rgba(10, 12, 18, .9); backdrop-filter: blur(10px);
 }
-.topbar-logo { display: none; height: 30px; }
+.topbar-logo { display: none; height: 38px; border-radius: 8px; }
 .topbar-title { font-family: var(--font-c); font-size: 26px; font-weight: 700; letter-spacing: .3px; flex: 1; text-transform: uppercase; }
 .content { padding: 24px 28px 40px; max-width: 1200px; }
 
@@ -146,7 +146,6 @@ label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); 
 .empty { text-align: center; color: var(--muted); padding: 40px 16px; border: 1px dashed var(--line); border-radius: var(--radius); }
 
 .cols-2 { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; }
-.cols-2 > * { min-width: 0; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
 .alert-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
 .alert-row:last-child { border-bottom: 0; }

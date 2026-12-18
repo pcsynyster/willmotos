@@ -1,65 +1,79 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0a0c12">
-<title>Will Motos | Gestão da Oficina</title>
-<link rel="manifest" href="manifest.json">
-<link rel="icon" href="img/icon-192.png">
-<link rel="apple-touch-icon" href="img/icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Will Motos Gestão</title>
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Will Motos">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="img/icon-192.png">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-
-<section id="splash" class="splash">
-  <img src="img/logo.png" alt="Will Motos" class="splash-logo">
-  <button class="btn btn-primary btn-lg" id="btnEntrar">Entrar</button>
-</section>
-
-<div id="app" class="app hidden">
-  <aside class="sidebar">
-    <div class="brand">
-      <img src="img/logo.png" alt="Will Motos">
-    </div>
-    <nav class="nav" id="nav">
-      <button data-view="inicio" class="active"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Início</span></button>
-      <button data-view="ordens"><svg viewBox="0 0 24 24"><path d="M7 3h10a2 2 0 0 1 2 2v16l-3-2-2 2-2-2-2 2-2-2-3 2V5a2 2 0 0 1 2-2zm2 5h6M9 12h6M9 16h4"/></svg><span>Ordens</span></button>
-      <button data-view="clientes"><svg viewBox="0 0 24 24"><path d="M16 19v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM21 19v-1a4 4 0 0 0-3-3.9M16 3.1a3.5 3.5 0 0 1 0 6.8"/></svg><span>Clientes</span></button>
-      <button data-view="motos"><svg viewBox="0 0 24 24"><path d="M5 17.5a3 3 0 1 0 0-.01zM19 17.5a3 3 0 1 0 0-.01zM5 17.5l4-7h5l3 7M14 10.5l-1.5-4H16M9 10.5H6"/></svg><span>Motos</span></button>
-      <button data-view="pecas"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><span>Peças</span></button>
-      <button data-view="caixa"><svg viewBox="0 0 24 24"><path d="M3 7h18v12H3zM3 7l2-3h14l2 3M12 10v6M9.5 11.5c0-1 1-1.5 2.5-1.5s2.5.6 2.5 1.5-1 1.3-2.5 1.5-2.5.6-2.5 1.5 1 1.5 2.5 1.5 2.5-.5 2.5-1.5"/></svg><span>Caixa</span></button>
-      <button data-view="config"><svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>Ajustes</span></button>
-    </nav>
-  </aside>
-
-  <main class="main">
-    <header class="topbar">
-      <img src="img/logo.png" alt="Will Motos" class="topbar-logo">
-      <div class="topbar-title" id="viewTitle">Início</div>
-      <button class="btn btn-primary" id="btnNovaOS"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span>Nova OS</span></button>
-    </header>
-    <div class="content" id="content"></div>
-  </main>
-</div>
-
-<div class="modal hidden" id="modal">
-  <div class="modal-box" id="modalBox">
-    <div class="modal-head">
-      <h2 id="modalTitle"></h2>
-      <button class="icon-btn" data-close aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-    </div>
-    <div class="modal-body" id="modalBody"></div>
-    <div class="modal-foot" id="modalFoot"></div>
+  <div id="carregando" class="carregando">
+    <img src="img/logo.png" alt="Will Motos" class="carregando-logo">
+    <div class="carregando-barra"><i></i></div>
   </div>
-</div>
 
-<div class="toast" id="toast"></div>
+  <header class="topo">
+    <img src="img/logo.png" alt="Will Motos" class="topo-logo">
+    <div class="topo-txt">
+      <strong>Will Motos Gestão</strong>
+      <span id="topoSub">Oficina e caixa</span>
+    </div>
+    <button class="topo-btn" data-acao="ajustes" aria-label="Ajustes">
+      <svg viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>
+    </button>
+  </header>
 
-<script src="lib/jspdf.umd.min.js"></script>
-<script src="logo-data.js"></script>
-<script src="app.js"></script>
+  <main id="main" class="main"></main>
+
+  <button id="fab" class="fab" aria-label="Adicionar">
+    <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+
+  <nav class="nav">
+    <button data-view="inicio">
+      <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Início</span>
+    </button>
+    <button data-view="ordens">
+      <svg viewBox="0 0 24 24"><path d="M7 3h10a2 2 0 0 1 2 2v16l-3-2-2 2-2-2-2 2-2-2-3 2V5a2 2 0 0 1 2-2zM9 8h6M9 12h6M9 16h3"/></svg>
+      <span>Ordens</span>
+    </button>
+    <button data-view="clientes">
+      <svg viewBox="0 0 24 24"><path d="M16 20v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM21 20v-1a4 4 0 0 0-3-3.9M16 4.1a3.5 3.5 0 0 1 0 6.8"/></svg>
+      <span>Clientes</span>
+    </button>
+    <button data-view="estoque">
+      <svg viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>
+      <span>Peças</span>
+    </button>
+    <button data-view="caixa">
+      <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20M16 15h2"/></svg>
+      <span>Caixa</span>
+    </button>
+  </nav>
+
+  <div id="sheet" class="sheet" aria-hidden="true">
+    <div class="sheet-fundo" data-acao="fechar"></div>
+    <div class="sheet-painel" role="dialog" aria-modal="true">
+      <div class="sheet-alca"></div>
+      <div id="sheet-corpo"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <input type="file" id="arquivo-backup" accept="application/json,.json" hidden>
+
+  <script src="lib/jspdf.umd.min.js"></script>
+  <script src="logo-data.js"></script>
+  <script src="app.js?v=2"></script>
+  <script src="pdf.js?v=2"></script>
 </body>
 </html>
